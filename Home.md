@@ -1,0 +1,9 @@
+# Welcome
+
+Welcome to the Hollywood-Classes instruction pages!  See the index sidebar to look up the classes or keep reading for an introduction.
+
+## Introduction to Class Table Conventions
+
+* Fields with underscores are considered read-only or private.
+* The _v member contains all inheritable functions and is known as the VTable.
+* Members of the root table of each class are considered "static" which means that the contents of the class need not to be passed as a self parameter, nor should the method syntax be used ( classname:method() ).
