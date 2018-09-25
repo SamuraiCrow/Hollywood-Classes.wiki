@@ -18,4 +18,4 @@ Methods are functions that are applied to a created object of a particular class
 
 ## Interfaces
 
-Interfaces are simple guarantees that methods exist for a particular purpose.  Bigger interfaces can imply additional interfaces by "implying" them at their definition.  Look at the interfaces page for more complete syntax examples.
+Interfaces are simple guarantees that methods exist for a particular purpose.  Bigger interfaces can extend additional interfaces by "implying" them at their definition.  Look at the interfaces page for more complete syntax examples.
